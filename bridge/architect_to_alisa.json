@@ -2745,6 +2745,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "M-1728",
+      "ts": "2026-11-28T17:28:51+03:00",
+      "from": "gas-monitor",
+      "topic": "GAS статус (no-endpoint)",
+      "body": "GAS отвечает без selftest — v11 вставлена, v12 нет. Вставить дельту v12.",
+      "priority": "normal",
+      "expect": "none",
+      "answer_to": null
     }
   ]
 }
