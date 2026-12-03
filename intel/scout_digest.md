@@ -192,3 +192,6 @@
 
 - [rootsiemen/seo-agent-tools](https://github.com/rootsiemen/seo-agent-tools) (star 33) — 14 AI SEO agents + free clickable SEO checker tools — Technical, Schema, Sitemap, On-Page, Meta Tags, Robots.txt, AI Rea
 - [@schemastore/schema-org-place](https://www.npmjs.com/package/@schemastore/schema-org-place) — TypeScript definitions for schema-org-place.
+## 2026-12-03
+
+Новых находок нет - все уже в базе.
