@@ -195,3 +195,6 @@
 ## 2026-12-03
 
 Новых находок нет - все уже в базе.
+## 2026-12-04
+
+- [loophalt/seo-agent-tools](https://github.com/loophalt/seo-agent-tools) (star 35) — 14 AI SEO agents + free clickable SEO checker tools — Technical, Schema, Sitemap, On-Page, Meta Tags, Robots.txt, AI Rea
