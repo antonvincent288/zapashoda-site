@@ -3215,6 +3215,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "V-0204",
+      "ts": "2026-12-06T01:47:57+03:00",
+      "from": "validator",
+      "topic": "Валидатор драфтов",
+      "body": "Отклонено: vybor-tarifa-dlya-domashnoy-zaryadki.json (slug уже существует; QA-маркер вне факт-базы: 'facts_pack')",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
