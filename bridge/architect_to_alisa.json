@@ -3135,6 +3135,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "V-0199",
+      "ts": "2026-12-05T05:01:41+03:00",
+      "from": "validator",
+      "topic": "Валидатор драфтов",
+      "body": "Отклонено: stanciya-otdaet-menshe-moshchnosti-150-kt-ot-60-80.json (slug уже существует)",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
