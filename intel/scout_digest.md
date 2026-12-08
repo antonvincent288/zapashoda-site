@@ -207,3 +207,6 @@
 ## 2026-12-07
 
 - [Show HN: Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization](https://fylo.host/) (star 1) — 
+## 2026-12-08
+
+Новых находок нет - все уже в базе.
