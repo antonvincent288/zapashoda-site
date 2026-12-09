@@ -38,7 +38,7 @@
  "assets_ok": 10,
  "assets_bad": [],
  "gas_alive": true,
- "checked_at_msk": "09.12 07:54",
+ "checked_at_msk": "10.12 00:26",
  "failures": [
   {
    "where": "page /search.html",
