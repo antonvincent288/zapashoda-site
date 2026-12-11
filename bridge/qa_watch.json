@@ -1,6 +1,6 @@
 {
- "sitemap_count": 565,
- "sitemap_ok": 565,
+ "sitemap_count": 566,
+ "sitemap_ok": 566,
  "sitemap_bad": [],
  "key_pages": {
   "/": 200,
@@ -38,7 +38,7 @@
  "assets_ok": 10,
  "assets_bad": [],
  "gas_alive": true,
- "checked_at_msk": "10.12 13:32",
+ "checked_at_msk": "11.12 08:59",
  "failures": [
   {
    "where": "page /search.html",
