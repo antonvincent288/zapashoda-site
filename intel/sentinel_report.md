@@ -1,13 +1,13 @@
 # Сторож — живой сайт
 
-Прогон: 2026-12-10 20:02 UTC | Вердикт: BROKEN
+Прогон: 2026-12-11 21:16 UTC | Вердикт: BROKEN
 
-- Страниц в sitemap: 585
+- Страниц в sitemap: 586
 - Не-200 страниц: 1
-- Внутренних ссылок всего: 53541
+- Внутренних ссылок всего: 53623
 - Сирот (0 входящих): 3
 - Ошибок JSON-LD: 0
-- Типы схем: ?:37, AboutPage:1, Article:427, BlogPosting:145, BreadcrumbList:279, CollectionPage:5, FAQPage:495, ItemList:2, Product:26, Service:1, WebPage:10
+- Типы схем: ?:37, AboutPage:1, Article:428, BlogPosting:145, BreadcrumbList:280, CollectionPage:5, FAQPage:496, ItemList:2, Product:26, Service:1, WebPage:10
 
 ## Не-200 страницы
 - https://zapashoda-ev.ru/mockups/echarts-hw.html/
