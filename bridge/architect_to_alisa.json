@@ -3605,6 +3605,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "V-0225",
+      "ts": "2026-12-12T13:18:31+03:00",
+      "from": "validator",
+      "topic": "Валидатор драфтов",
+      "body": "Принято и опубликовано: zimnee-khranenie-ev-parking-2-4-nedeli",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
