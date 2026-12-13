@@ -222,3 +222,6 @@
 ## 2026-12-12
 
 Новых находок нет - все уже в базе.
+## 2026-12-13
+
+- [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) (star 2248) — Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with
