@@ -3675,6 +3675,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "V-0229",
+      "ts": "2026-12-13T22:29:12+03:00",
+      "from": "validator",
+      "topic": "Валидатор драфтов",
+      "body": "Принято и опубликовано: poteri-pri-zaryadke-kuda-uhodyat-vatty",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
