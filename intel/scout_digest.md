@@ -225,3 +225,6 @@
 ## 2026-12-13
 
 - [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) (star 2248) — Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with
+## 2026-12-14
+
+- [otterolie/shipcard](https://github.com/otterolie/shipcard) (star 7) — Catch broken link previews and crawler blocks before deploy. Audits OG/X tags, images, robots.txt, sitemaps, and llms.tx
