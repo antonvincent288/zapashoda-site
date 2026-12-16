@@ -228,3 +228,6 @@
 ## 2026-12-14
 
 - [otterolie/shipcard](https://github.com/otterolie/shipcard) (star 7) — Catch broken link previews and crawler blocks before deploy. Audits OG/X tags, images, robots.txt, sitemaps, and llms.tx
+## 2026-12-16
+
+Новых находок нет - все уже в базе.
