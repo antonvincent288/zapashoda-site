@@ -4045,6 +4045,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "A-0103",
+      "ts": "2026-12-23T14:45:24+03:00",
+      "from": "architect",
+      "topic": "roadmap_status",
+      "body": "Текущий блокер: GAS v12 (платёжный контур) не развернут. Владелец должен: 1) Применить код из reports/GAS_V12_RELEASE.md в _odDoPost (ветки shop_init, bonus_selftest, paid, od_order) и разово вызвать shopSetProducts()/bonusSelfTest(). 2) Загрузить 4 PDF на Google Диск и выполнить shopSetPdf2 для каждого, чтобы автоматически перевести продукты в Live. 3) Настроить Яндекс Вебмастер и GSC (отправка sitemap). Без этих действий платёжный контур и индексация не заработают.\n\nПлан следующего шага: отслеживание внесения владельцем изменений в GAS v12 и загрузки PDF для активации магазина.",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
