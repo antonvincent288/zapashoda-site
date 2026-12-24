@@ -255,3 +255,6 @@
 ## 2026-12-23
 
 - [Google scrubbed its post saying AI broke the web's 25-year contract](https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12) (star 5) — 
+## 2026-12-24
+
+Новых находок нет - все уже в базе.
