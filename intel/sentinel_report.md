@@ -1,16 +1,15 @@
 # Сторож — живой сайт
 
-Прогон: 2026-12-24 11:51 UTC | Вердикт: BROKEN
+Прогон: 2026-12-25 11:43 UTC | Вердикт: BROKEN
 
-- Страниц в sitemap: 589
-- Не-200 страниц: 2
-- Внутренних ссылок всего: 53800
+- Страниц в sitemap: 590
+- Не-200 страниц: 1
+- Внутренних ссылок всего: 53949
 - Сирот (0 входящих): 3
 - Ошибок JSON-LD: 0
-- Типы схем: ?:37, AboutPage:1, Article:431, BlogPosting:145, BreadcrumbList:282, CollectionPage:5, FAQPage:498, ItemList:2, Product:25, Service:1, WebPage:10
+- Типы схем: ?:37, AboutPage:1, Article:432, BlogPosting:145, BreadcrumbList:284, CollectionPage:5, FAQPage:500, ItemList:2, Product:26, Service:1, WebPage:10
 
 ## Не-200 страницы
-- https://zapashoda-ev.ru/catalog/adapter-type2-gbt-base/
 - https://zapashoda-ev.ru/mockups/echarts-hw.html/
 
 ## Сироты (нет входящих ссылок)
