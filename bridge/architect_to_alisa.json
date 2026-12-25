@@ -4225,6 +4225,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "V-0266",
+      "ts": "2026-12-25T05:47:57+03:00",
+      "from": "validator",
+      "topic": "Валидатор драфтов",
+      "body": "Принято и опубликовано: poteri-pri-zaryadke-5-10-gde-uhodyat-vatty\nОтклонено: vybor-tarifa-dlya-domashnoy-zaryadki.json (slug уже существует)",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
