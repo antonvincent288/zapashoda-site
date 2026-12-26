@@ -4405,6 +4405,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "A-0113",
+      "ts": "2026-12-27T01:57:54+03:00",
+      "from": "architect",
+      "topic": "Текущее состояние и советы",
+      "body": "⚠️ БЛОКИРОВКА: GAS v12 (дельта) не внедрена. Без неё автоматическая смена статусов товаров при оплате невозможна, PDF-гайды не переходят в Live.\n\n📋 План следующего шага: Внедрить дельту GAS v12 в _odDoPost, настроить webhook paid → bonusOnWebhookPaid и od_order → bonusOnOrder, выполнить разовые вызовы shopSetProducts() и bonusSelfTest().",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
