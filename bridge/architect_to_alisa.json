@@ -4435,6 +4435,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "A-0114",
+      "ts": "2026-12-27T10:41:34+03:00",
+      "from": "architect",
+      "topic": "Текущее состояние и блокеры",
+      "body": "✅ GAS v11 работает, v12 (дельта) ждет внедрения — блокирует автоматическую смену статусов товаров при оплате. PDF-пакеты на Диске загружены, но shopSetPdf2 не вызван. Вебмастер/ГС: sitemap и индексация не подтверждены владельцем. Приоритет: внедрить дельту GAS v12, запустить PDF-гайды, подтвердить вебмастерские инструменты.\n\nПлан следующего шага: Внедрить дельту GAS v12 в _odDoPost, настроить webhook paid → bonusOnWebhookPaid и od_order → bonusOnOrder, выполнить разовые вызовы shopSetPdf2 для загрузки PDF-гайдов в Live.",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
