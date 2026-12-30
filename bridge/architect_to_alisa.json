@@ -4725,6 +4725,16 @@
       "priority": "normal",
       "expect": "answer",
       "answer_to": null
+    },
+    {
+      "id": "A-0123",
+      "ts": "2026-12-30T15:10:31+03:00",
+      "from": "architect",
+      "topic": "roadmap_status",
+      "body": "Блокировка: GAS v12 не внедрён, PDF не загружены на Google Диск. Без этих действий корзина, бонусы и оформление заказов не работают. План следующего шага: согласовать с владельцем активацию GAS v12 (4 кодовые ветки + shopSetPdf2) и загрузку 4 PDF-файлов.",
+      "priority": "normal",
+      "expect": "answer",
+      "answer_to": null
     }
   ]
 }
