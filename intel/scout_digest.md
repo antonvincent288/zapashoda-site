@@ -279,3 +279,7 @@
 ## 2026-12-31
 
 Новых находок нет - все уже в базе.
+## 2027-01-01
+
+- [houtini-ai/seo-audit](https://github.com/houtini-ai/seo-audit) (star 117) — Professional SEO audits in Claude: technical, content, internal links and AI search (AIO), with the fixes in order of th
+- [@schemastore/schema-org-thing](https://www.npmjs.com/package/@schemastore/schema-org-thing) — TypeScript definitions for schema-org-thing.
