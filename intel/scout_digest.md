@@ -283,3 +283,6 @@
 
 - [houtini-ai/seo-audit](https://github.com/houtini-ai/seo-audit) (star 117) — Professional SEO audits in Claude: technical, content, internal links and AI search (AIO), with the fixes in order of th
 - [@schemastore/schema-org-thing](https://www.npmjs.com/package/@schemastore/schema-org-thing) — TypeScript definitions for schema-org-thing.
+## 2027-01-02
+
+- [CricketPrize/technical-seo-growth-kit](https://github.com/CricketPrize/technical-seo-growth-kit) (star 25) — Programmatic Technical SEO, Structured Data, Landing Pages & Growth — production Agent Skills (technical-seo, seo-kit, l
